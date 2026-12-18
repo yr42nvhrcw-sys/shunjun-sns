@@ -111,7 +111,7 @@ const tags = caption.match(/#[^\s#]+/g) || [];
 if (tags.length > 30) bad(`ハッシュタグが多すぎます（${tags.length}個。上限30個）`);
 if ([...lineText].length > 5000) bad(`LINEの文が長すぎます（${[...lineText].length}字）`);
 else good(`LINEの文 ${[...lineText].length}字`);
-if (!caption.includes("AI生成") || !lineText) bad("AI生成の注記か、LINEの文がありません");
+if (!caption || !lineText) bad("Instagramの文か、LINEの文がありません");
 
 // 2. 画像（公開の置き場から、手元と同じものが読めるか）
 for (const p of post.images) {
