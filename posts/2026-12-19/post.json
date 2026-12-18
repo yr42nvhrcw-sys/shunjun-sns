@@ -1,8 +1,20 @@
 {
   "date": "2026-12-19",
   "publishAt": "2026-12-19T17:00:00+09:00",
-  "images": ["posts/2026-12-19/1.jpg", "posts/2026-12-19/2.jpg"],
-  "approved": false,
-  "instagram": { "status": "draft" },
-  "line": { "images": ["posts/2026-12-19/1.jpg"], "status": "draft" }
+  "images": [
+    "posts/2026-12-19/1.jpg",
+    "posts/2026-12-19/2.jpg"
+  ],
+  "approved": true,
+  "instagram": {
+    "status": "approved"
+  },
+  "line": {
+    "images": [
+      "posts/2026-12-19/1.jpg"
+    ],
+    "status": "approved"
+  },
+  "approvedHash": "b340a23a9770ce3ef63c2ea732e8076133289fe7315c898cc2e95aea3c732871",
+  "approvedAt": "2026-12-18T10:58:06.597Z"
 }
