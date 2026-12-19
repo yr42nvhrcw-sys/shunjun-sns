@@ -7,13 +7,16 @@
   ],
   "approved": true,
   "instagram": {
-    "status": "approved"
+    "status": "published",
+    "at": "2026-12-19T08:01:00.035Z",
+    "permalink": "https://www.instagram.com/p/DhH2bGKICqt/"
   },
   "line": {
     "images": [
       "posts/2026-12-19/1.jpg"
     ],
-    "status": "approved"
+    "status": "published",
+    "at": "2026-12-19T08:01:07.100Z"
   },
   "approvedHash": "b340a23a9770ce3ef63c2ea732e8076133289fe7315c898cc2e95aea3c732871",
   "approvedAt": "2026-12-18T10:58:06.597Z"
