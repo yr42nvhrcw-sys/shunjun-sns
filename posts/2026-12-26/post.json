@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-26",
+  "publishAt": "2026-12-26T17:00:00+09:00",
+  "images": ["posts/2026-12-26/1.jpg", "posts/2026-12-26/2.jpg"],
+  "approved": false,
+  "instagram": { "status": "draft" },
+  "line": { "images": ["posts/2026-12-26/1.jpg"], "status": "draft" }
+}

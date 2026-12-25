@@ -14,6 +14,21 @@
         "posts/2026-12-19/2.jpg"
       ],
       "status": "Instagram: published / LINE: published"
+    },
+    {
+      "date": "2026-12-26",
+      "week": "2026-12-26〜2027-01-01",
+      "theme": "年末年始は、あったかく。",
+      "recipes": [
+        "pot-002",
+        "duck-001",
+        "beginner-098"
+      ],
+      "images": [
+        "posts/2026-12-26/1.jpg",
+        "posts/2026-12-26/2.jpg"
+      ],
+      "status": "draft（本人の確認待ち）"
     }
   ]
 }
